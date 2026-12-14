@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+venv/
+.ipynb_checkpoints/
+Objects/
+Listings/
+DebugConfig/
+*.uvguix.*
+*.o
+*.d
+*.axf
